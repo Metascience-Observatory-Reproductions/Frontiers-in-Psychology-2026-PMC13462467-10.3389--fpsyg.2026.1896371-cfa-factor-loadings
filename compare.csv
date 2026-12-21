@@ -1,0 +1,46 @@
+table,Item,stream_position,published,generated,diff
+AI Dependency – Cognitive Integration & Habit (Factor 1),AID_F1_1,0,0.795,0.7948685661204493,1.31e-04
+AI Dependency – Cognitive Integration & Habit (Factor 1),AID_F1_2,1,0.769,0.7694694279531527,-4.69e-04
+AI Dependency – Cognitive Integration & Habit (Factor 1),AID_F1_3,2,0.801,0.8009075415240278,9.25e-05
+AI Dependency – Cognitive Integration & Habit (Factor 1),AID_F1_4,3,0.836,0.835921194256321,7.88e-05
+AI Dependency – Cognitive Integration & Habit (Factor 1),AID_F1_5,4,0.766,0.7656338650110666,3.66e-04
+AI Dependency – Cognitive Integration & Habit (Factor 1),AID_F1_6,5,0.766,0.7656345217220328,3.65e-04
+AI Dependency – Cognitive Integration & Habit (Factor 1),AID_F1_7,6,0.838,0.8381685126202957,-1.69e-04
+AI Dependency – Cognitive Integration & Habit (Factor 1),AID_F1_8,7,0.806,0.8056973891661163,3.03e-04
+AI Dependency – Cognitive Integration & Habit (Factor 1),AID_F1_9,8,0.756,0.756221024562602,-2.21e-04
+AI Dependency – Autonomy Erosion (Factor 2),AID_F2_1,9,0.777,0.7767024017434386,2.98e-04
+AI Dependency – Autonomy Erosion (Factor 2),AID_F2_2,10,0.736,0.7364632922875015,-4.63e-04
+AI Dependency – Autonomy Erosion (Factor 2),AID_F2_3,11,0.736,0.7363708098571897,-3.71e-04
+AI Dependency – Autonomy Erosion (Factor 2),AID_F2_4,12,0.765,0.7646784908626414,3.22e-04
+AI Dependency – Autonomy Erosion (Factor 2),AID_F2_5,13,0.678,0.6784687902136881,-4.69e-04
+AI Dependency – Autonomy Erosion (Factor 2),AID_F2_6,14,0.686,0.6860032866994787,-3.29e-06
+Learned Helplessness (Chinese LHS),LH_1,15,0.730,0.7296970611841562,3.03e-04
+Learned Helplessness (Chinese LHS),LH_2,16,0.709,0.7094225995849509,-4.23e-04
+Learned Helplessness (Chinese LHS),LH_3,17,0.769,0.7691411299667873,-1.41e-04
+Learned Helplessness (Chinese LHS),LH_4,18,0.714,0.7141389166015455,-1.39e-04
+Learned Helplessness (Chinese LHS),LH_5,19,0.691,0.6914463334399119,-4.46e-04
+Learned Helplessness (Chinese LHS),LH_6,20,0.821,0.8209541946014699,4.58e-05
+Learned Helplessness (Chinese LHS),LH_7,21,0.745,0.7448400664781059,1.60e-04
+Learned Helplessness (Chinese LHS),LH_8,22,0.758,0.7580387692109566,-3.88e-05
+Learned Helplessness (Chinese LHS),LH_9,23,0.691,0.6908863316203945,1.14e-04
+Learned Helplessness (Chinese LHS),LH_10,24,0.731,0.7305027773963668,4.97e-04
+Learned Helplessness (Chinese LHS),LH_11,25,0.760,0.759991516536944,8.48e-06
+Learned Helplessness (Chinese LHS),LH_12,26,0.703,0.7032052890159963,-2.05e-04
+Learned Helplessness (Chinese LHS),LH_13,27,0.772,0.7719064108255552,9.36e-05
+Learned Helplessness (Chinese LHS),LH_14,28,0.728,0.7279712589536538,2.87e-05
+"AI Literacy (Wang et al., 2022)",AIL_1,29,0.732,0.7318737812593026,1.26e-04
+"AI Literacy (Wang et al., 2022)",AIL_2,30,0.718,0.7179232024496771,7.68e-05
+"AI Literacy (Wang et al., 2022)",AIL_3,31,0.828,0.8283525183029021,-3.53e-04
+"AI Literacy (Wang et al., 2022)",AIL_4,32,0.744,0.7443926248867929,-3.93e-04
+"AI Literacy (Wang et al., 2022)",AIL_5,33,0.697,0.6974030081969845,-4.03e-04
+"AI Literacy (Wang et al., 2022)",AIL_6,34,0.782,0.7820145210446435,-1.45e-05
+"AI Literacy (Wang et al., 2022)",AIL_7,35,0.690,0.690062035751304,-6.20e-05
+"AI Literacy (Wang et al., 2022)",AIL_8,36,0.754,0.754398861775214,-3.99e-04
+"AI Literacy (Wang et al., 2022)",AIL_9,37,0.657,0.65681484442541,1.85e-04
+"AI Literacy (Wang et al., 2022)",AIL_10,38,0.685,0.6852316277995706,-2.32e-04
+"AI Literacy (Wang et al., 2022)",AIL_11,39,0.754,0.7538587556141105,1.41e-04
+"AI Literacy (Wang et al., 2022)",AIL_12,40,0.778,0.7782309960997935,-2.31e-04
+Academic Intrinsic Motivation (AMS),IM_1,41,0.780,0.7801410484356991,-1.41e-04
+Academic Intrinsic Motivation (AMS),IM_2,42,0.772,0.7715305515283528,4.69e-04
+Academic Intrinsic Motivation (AMS),IM_3,43,0.766,0.7659668891323214,3.31e-05
+Academic Intrinsic Motivation (AMS),IM_4,44,0.731,0.7306443402889772,3.56e-04
